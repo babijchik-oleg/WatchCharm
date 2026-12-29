@@ -1,0 +1,198 @@
+/* ========================================
+   Home - Mobile First Responsive Styles
+   ======================================== */
+
+/* CSS Variables for easy theming (scoped to the home section) */
+.home {
+  --home-bg: #ffffff;
+  --home-text: #1a1a1a;
+  --home-accent: #3350e9;
+  --home-border: #eaeaea;
+  --transition: all 0.3s ease;
+}
+
+/* ========================================
+   Base / Mobile Styles (< 768px)
+   ======================================== */
+
+.home {
+  background: var(--home-bg);
+  color: var(--home-text);
+  padding: 48px 16px;
+}
+
+.container {
+  max-width: 365px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+.heroTitle {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 95%;
+  letter-spacing: -0.02em;
+  color: var(--main);
+  margin-bottom: 20px;
+}
+
+.spanTitle {
+  color: #3350e9;
+}
+
+.heroText {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 129%;
+  letter-spacing: -0.02em;
+  color: rgba(12, 12, 12, 0.7);
+  margin-bottom: 28px;
+  max-width: 300px;
+}
+
+.users {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.usersList {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.usersItem {
+  display: flex;
+}
+
+.scrollLink {
+  display: inline-block;
+  color: var(--home-accent);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.scrollLink:hover {
+  text-decoration: underline;
+}
+
+.heroImg {
+  border-radius: 30px;
+  margin-bottom: 60px;
+  width: 100%;
+  max-width: 335px;
+  height: auto;
+  display: block;
+}
+
+/* ========================================
+   Tablet Styles (768px and up)
+   ======================================== */
+
+@media (min-width: 768px) {
+  .home {
+    padding: 50px 25px;
+  }
+
+  .container {
+    max-width: 768px;
+  }
+
+  .heroContainer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 48px;
+  }
+
+  .heroTitle {
+    font-size: 48px;
+    margin-bottom: 24px;
+  }
+
+  .heroText {
+    font-size: 16px;
+    margin-bottom: 32px;
+    max-width: 400px;
+  }
+
+  .users {
+    margin-bottom: 32px;
+    max-width: 400px;
+  }
+
+  .heroImg {
+    max-width: 600px;
+    margin-bottom: 80px;
+  }
+}
+
+/* ========================================
+   Large Desktop Styles (1440px and up)
+   ======================================== */
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1440px;
+  }
+
+  .heroContainer {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 48px;
+  }
+
+  .heroTitle {
+    font-size: 64px;
+  }
+
+  .heroText {
+    font-size: 20px;
+    max-width: 600px;
+  }
+
+  .users {
+    max-width: 600px;
+  }
+
+  .heroImg {
+    max-width: 600px;
+  }
+}
+
+/* ========================================
+   Reduced Motion
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .home,
+  .home *,
+  .home *::before,
+  .home *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

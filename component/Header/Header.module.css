@@ -1,0 +1,336 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* --- Верхняя строка --- */
+.topRow {
+  padding: 12px 0;
+}
+
+.topRowInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111827;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* --- Поиск --- */
+.searchForm {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: #f9fafb;
+}
+
+.desktopSearch {
+  flex: 1;
+  max-width: 420px;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 9px 14px;
+  font-size: 0.9rem;
+  color: #111827;
+  outline: none;
+}
+
+.searchBtn {
+  border: none;
+  background: transparent;
+  padding: 0 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+/* --- Контакты --- */
+.contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  white-space: nowrap;
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+}
+
+.hours {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* --- Правые действия --- */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.accountWrapper {
+  position: relative;
+}
+
+.actionBtn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: none;
+  background: transparent;
+  color: #111827;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.actionBtn:hover {
+  background-color: #f3f4f6;
+}
+
+.badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background-color: #111827;
+  color: #ffffff;
+  font-size: 0.65rem;
+  line-height: 16px;
+  text-align: center;
+}
+
+.cartTotal {
+  font-variant-numeric: tabular-nums;
+}
+
+.accountDropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  width: 220px;
+  padding: 8px;
+  margin: 0;
+  list-style: none;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  z-index: 200;
+}
+
+.dropdownLink {
+  display: block;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #374151;
+  text-decoration: none;
+}
+
+.dropdownLink:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* --- Вторая строка (Desktop) --- */
+.bottomRow {
+  position: relative;
+  border-top: 1px solid #f3f4f6;
+  background-color: #ffffff;
+}
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink,
+.saleLink {
+  display: inline-block;
+  padding: 12px 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #1f2937;
+}
+
+.saleLink {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.navLink:hover {
+  color: #111827;
+}
+
+/* Выпадающие списки */
+.simpleDropdown,
+.megaMenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+  padding: 16px;
+  z-index: 150;
+}
+
+.navItem:hover > .simpleDropdown,
+.navItem:focus-within > .simpleDropdown,
+.navItem:hover > .megaMenu,
+.navItem:focus-within > .megaMenu {
+  display: block;
+}
+
+.brandsGrid,
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(140px, 1fr));
+  gap: 4px 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.megaMenu {
+  left: -120px;
+  width: 780px;
+  max-width: calc(100vw - 32px);
+}
+
+.navItem:hover > .megaMenu,
+.navItem:focus-within > .megaMenu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 24px;
+}
+
+.megaTitle {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.megaList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Мобильные элементы (скрыты на Desktop) --- */
+.mobileSearchRow,
+.burgerBtn,
+.mobileDrawer {
+  display: none;
+}
+
+/* --- Адаптив (Mobile <= 1024px) --- */
+@media (max-width: 1024px) {
+  .desktopSearch,
+  .hours,
+  .contactText,
+  .actionLabel,
+  .wishlistBtn,
+  .bottomRow {
+    display: none;
+  }
+
+  .mobileSearchRow {
+    display: block;
+    padding: 0 0 12px;
+  }
+
+  .burgerBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 1.1rem;
+    cursor: pointer;
+  }
+
+  .mobileDrawer {
+    display: block;
+    border-top: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    padding: 8px 16px 16px;
+  }
+
+  .mobileNavList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mobileNavList a {
+    display: block;
+    padding: 10px 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #111827;
+  }
+
+  .mobileNavList a:hover {
+    background-color: #f3f4f6;
+  }
+}
