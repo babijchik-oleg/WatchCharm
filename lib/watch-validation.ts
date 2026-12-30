@@ -4,7 +4,9 @@ export interface Watch {
   price: number;
   oldPrice?: number;
   onSale?: boolean;
+  isBestseller?: boolean;
   image: string;
+  gallery?: string[];
   shortSpecs: string[];
   description: string;
 }
