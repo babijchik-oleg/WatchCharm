@@ -1,5 +1,7 @@
 "use client";
 
+const currentYear = new Date().getFullYear();
+
 export default function CopyrightYear() {
-  return <span suppressHydrationWarning>{new Date().getFullYear()}</span>;
+  return <span suppressHydrationWarning>{currentYear}</span>;
 }

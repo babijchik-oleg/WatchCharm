@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import CopyrightYear from "./CopyringhtYear";
 import Link from "next/link";
 import { CONTACT_INFO, IMPORTANT_INFO_LINKS } from "@/lib/footer-links";
 import styles from "./Footer.module.css";
@@ -91,7 +91,7 @@ export default function Footer() {
         {/* Нижняя строка под всеми колонками */}
         <div className={styles.bottomBar}>
           <p className={styles.copyright}>
-            © {new Date().getFullYear()} WatchCharm. Все права защищены.
+            © {<CopyrightYear />} WatchCharm. Все права защищены.
           </p>
         </div>
       </div>
