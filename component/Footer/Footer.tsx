@@ -1,5 +1,3 @@
-"use client";
-
 import CopyrightYear from "./CopyrightYear";
 import Link from "next/link";
 import { CONTACT_INFO, IMPORTANT_INFO_LINKS } from "@/lib/footer-links";
